@@ -1,3 +1,7 @@
+## Architecture
+
+![EKS Architecture](images/architecture-complete.png)
+
 # AWS EKS Kubernetes Cluster Deployment
 
 This project demonstrates the provisioning and configuration of a **managed Kubernetes cluster on AWS using Amazon EKS**. The goal was to understand the infrastructure and orchestration components involved in running Kubernetes workloads in a cloud environment, and how AWS services interact to support containerized applications at scale.
