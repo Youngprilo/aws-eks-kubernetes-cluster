@@ -37,6 +37,8 @@ The objective was to:
 ---
 
 # Architecture
+https://learn.nextwork.org/projects/static/aws-compute-eks1/architecture-complete.png
+
 
 The deployed architecture consists of the following components:
 
